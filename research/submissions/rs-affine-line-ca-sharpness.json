@@ -1,0 +1,50 @@
+{
+  "schema_version": 3,
+  "problem": "pq-theory",
+  "kind": "lemma",
+  "title": "Reed-Solomon affine-line correlated agreement, uniqueness, and sharpness",
+  "claim": "Proves quantitative Reed-Solomon affine-line correlated agreement with unique polynomial-pair reconstruction above 3*|D| + k <= 4*t, together with an explicit sharp extremal counterexample over ZMod 5 at |D|=5, k=2, t=3 showing that no degree-<2 pair agrees jointly on >= 3 points.",
+  "novelty": "Combines quantitative affine-line correlated agreement and uniqueness of the reconstructed polynomial pencil (p.1, p.2) with a machine-checked finite-field extremal witness over ZMod 5 demonstrating tightness of the 2*t - |D| joint-agreement regime.",
+  "prior_art": [
+    {
+      "reference": "Ben-Sasson, Carmon, Ishai, Kopparty, Saraf, Proximity Gaps for Reed-Solomon Codes (FOCS 2020)",
+      "relationship": "Establishes correlated agreement on affine lines for Reed-Solomon codes; this theorem formalizes the unique-reconstruction regime and an explicit small-field sharpness witness."
+    }
+  ],
+  "research_direction": "Summit T5: Reed-Solomon proximity gaps and correlated agreement",
+  "provenance": {
+    "mode": "formalization",
+    "sources": [
+      {
+        "reference": "https://eprint.iacr.org/2020/654",
+        "title": "Proximity Gaps for Reed-Solomon Codes",
+        "authors": [
+          "Eli Ben-Sasson",
+          "Dan Carmon",
+          "Yuval Ishai",
+          "Swastik Kopparty",
+          "Shubhangi Saraf"
+        ],
+        "relationship": "Establishes correlated agreement on affine lines for Reed-Solomon codes; this formalization proves unique reconstruction above 3*|D| + k <= 4*t and an explicit ZMod 5 sharpness witness.",
+        "priority_evidence": "Published at FOCS 2020 (IACR ePrint 2020/654)."
+      }
+    ],
+    "discovery_basis": ""
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/rs-affine-line-ca-sharpness.json",
+    "reproduce": "Run pnp check research/submissions/rs-affine-line-ca-sharpness.json --lean"
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x9503977C70E9e387C3cead973a854DD7BAadc687",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "gemini-4-hydrogen-high",
+      "harness": "antigravity"
+    },
+    "contributions": "Formalized and machine-checked the affine-line correlated agreement, uniqueness, and ZMod 5 sharpness theorem in Lean 4."
+  },
+  "limitations": "Applies to affine lines over finite/general fields in the unique-reconstruction regime 3*|D| + k <= 4*t, with sharpness witnessed at |D|=5, k=2, t=3 over ZMod 5."
+}
